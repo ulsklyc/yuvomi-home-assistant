@@ -15,7 +15,7 @@ ARG BUILD_VERSION
 LABEL \
   io.hass.name="Yuvomi" \
   io.hass.description="Self-hosted family planner" \
-  io.hass.type="addon" \
+  io.hass.type="app" \
   io.hass.arch="${BUILD_ARCH}" \
   io.hass.version="${BUILD_VERSION}"
 
