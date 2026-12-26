@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.102.0
+
+- Based on [Yuvomi 2.102.0](https://github.com/ulsklyc/yuvomi/releases/tag/v2.102.0).
+
 ## 2.101.1
 
 - Based on [Yuvomi 2.101.1](https://github.com/ulsklyc/yuvomi/releases/tag/v2.101.1)
