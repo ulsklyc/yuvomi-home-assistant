@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.104.0
+
+- Based on [Yuvomi 2.104.0](https://github.com/ulsklyc/yuvomi/releases/tag/v2.104.0)
+  (changes since 2.101.1: [2.102.0](https://github.com/ulsklyc/yuvomi/releases/tag/v2.102.0),
+  [2.103.0](https://github.com/ulsklyc/yuvomi/releases/tag/v2.103.0)).
+
 ## 2.101.1
 
 - Based on [Yuvomi 2.101.1](https://github.com/ulsklyc/yuvomi/releases/tag/v2.101.1)
